@@ -23,7 +23,7 @@ This is the screenshot to show that the I have Installed ZenHub Plugin
 ![](https://github.com/ROHITHKUMARN/CS5542-BigDataAnalytics-RohithKumar/blob/master/ICP-1/Documentation/Zenhub.png)
 
 
-#IntelliJ IDE
+# IntelliJ IDE
 
 This is the screenshot to show that I have successfully installed IntelliJ IDE
 
@@ -54,7 +54,7 @@ This is the screenshot to show that I have installed Python
 
 ![](https://github.com/ROHITHKUMARN/CS5542-BigDataAnalytics-RohithKumar/blob/master/ICP-1/Documentation/python.png)
 
-#Spark
+# Spark
 
 This is the screenshot to show that I have installed Spark
 
