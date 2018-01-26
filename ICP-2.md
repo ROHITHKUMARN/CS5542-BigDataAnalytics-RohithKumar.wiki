@@ -2,6 +2,9 @@ Name: Nagulapati Rohith Kumar, Class ID: 16
 
 Name: Nageswara Rao Nandigama, Class ID: 17
 
+Partner link: https://github.com/Nagumkc/CS5542-BigDataAnalytics/wiki/ICP-2
+
+
 ICP ID: 6-2
 
 
