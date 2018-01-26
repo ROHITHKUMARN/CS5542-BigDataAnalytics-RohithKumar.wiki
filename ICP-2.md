@@ -9,14 +9,14 @@ This is the in-class exercise about grouping words based on staring character
 
 
 
-# Source Code:
+### Source Code:
 
 
 ![](https://github.com/ROHITHKUMARN/CS5542-BigDataAnalytics-RohithKumar/blob/master/ICP-2/Documentation/Screen%20Shot%202018-01-25%20at%206.15.07%20PM.png)
 
  Steps:
 
-1. Read inut file
+1. Read input file
 
 2. Split the line in to tokens
 
