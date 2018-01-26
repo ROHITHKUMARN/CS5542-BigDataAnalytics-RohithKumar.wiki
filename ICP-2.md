@@ -1,5 +1,30 @@
+Name: Nagulapati Rohith Kumar, Class ID: 16
 
-# Output:
+Name: Nageswara Rao Nandigama, Class ID: 17
+
+ICP ID: 6-2
+
+
+This is the in-class exercise about grouping words based on staring character
+
+
+
+# Source Code:
+
+
+![](https://github.com/ROHITHKUMARN/CS5542-BigDataAnalytics-RohithKumar/blob/master/ICP-2/Documentation/Screen%20Shot%202018-01-25%20at%206.15.07%20PM.png)
+
+ Steps:
+
+1. Read inut file
+
+2. Split the line in to tokens
+
+3. Group the words based on starting character and then
+
+4. Print on the output screen
+
+### Output:
 
 (T,CompactBuffer(The, The, The, The, The, T))
 
